@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital_Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* General Reset */
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+    
+        body {
+          font-family: 'Segoe UI', sans-serif;
+          line-height: 1.6;
+          background: #f4f8fb;
+          color: #333;
+        }
+    
+        /* Hospital Title */
+        .hospital-name {
+          text-align: center;
+          font-size: 2.2rem;
+          font-weight: bold;
+          padding: 1rem 0 0.5rem;
+          color: #0077b6;
+          background-color: #e0f7fa;
+          letter-spacing: 1px;
+        }
+    
+        /* Navbar */
+        .navbar {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          background: #0077b6;
+          color: #fff;
+          padding: 1rem 2rem;
+        }
+    
+        .logo {
+          font-size: 1.5rem;
+          font-weight: bold;
+        }
+    
+        .nav-links a {
+          color: #fff;
+          text-decoration: none;
+          margin-left: 1.5rem;
+          font-weight: 500;
+        }
+    
+        .nav-links a:hover {
+          text-decoration: underline;
+        }
+    
+        /* Hero Section */
+        .hero {
+          text-align: center;
+          padding: 4rem 2rem;
+          background: #caf0f8;
+        }
+    
+        .hero h1 {
+          font-size: 2.5rem;
+          margin-bottom: 1rem;
+          color: #03045e;
+        }
+    
+        .hero p {
+          font-size: 1.2rem;
+          margin-bottom: 2rem;
+        }
+    
+        .cta-button {
+          background: #0077b6;
+          color: white;
+          padding: 0.8rem 1.5rem;
+          border-radius: 5px;
+          text-decoration: none;
+          font-weight: bold;
+        }
+    
+        .cta-button:hover {
+          background: #023e8a;
+        }
+    
+        /* Cards Section */
+        .cards {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+          gap: 2rem;
+          padding: 3rem 2rem;
+          background: #f8f9fa;
+        }
+    
+        .card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+    
+        .card i {
+          font-size: 2.5rem;
+          color: #0077b6;
+          margin-bottom: 1rem;
+        }
+    
+        .card h3 {
+          margin-bottom: 0.5rem;
+        }
+    
+        .card p {
+          font-size: 0.95rem;
+        }
+    
+        /* About Section */
+        .about {
+          padding: 3rem 2rem;
+          background: #ffffff;
+          text-align: center;
+        }
+    
+        .about h2 {
+          font-size: 2rem;
+          margin-bottom: 1rem;
+          color: #0077b6;
+        }
+    
+        /* Footer */
+        .footer {
+          background: #0077b6;
+          color: white;
+          text-align: center;
+          padding: 1rem;
+        }
+
+        .animated-icon {
+            animation: pulse 2s infinite;
+            margin-right: 0.5rem;
+            color: #0077b6;
+        }
+
+            /* Pulse Animation */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.75;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+    </style>
+</head>
+<body>
+        <!-- Hospital Name -->
+        <div class="hospital-name">
+            <i class="fas fa-hospital animated-icon"></i> Al_Moeez Hospital
+        </div>
+          
+          
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="logo">🏥 HMS</div>
+            <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="Add_doctor.html">Doctors</a>
+            <a href="Add_patient.html" target="_blank">Patients</a>
+            <a href="Appointments.html">Appointments</a>
+            <a href="Records.html">Records</a>
+            </nav>
+        </header>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Welcome to Hospital Management System</h1>
+            <p>Your health, our priority — manage everything in one place.</p>
+            <a href="#" class="cta-button">Get Started</a>
+        </section>
+        
+        <!-- Cards Section -->
+        <section class="cards">
+            <div class="card">
+            <i class="fas fa-user-md"></i>
+            <h3>Doctors</h3>
+            <p>View or manage registered doctors</p>
+            </div>
+            <div class="card">
+            <i class="fas fa-procedures"></i>
+            <h3>Patients</h3>
+            <p>Manage patient profiles and info</p>
+            </div>
+            <div class="card">
+            <i class="fas fa-calendar-check"></i>
+            <h3>Appointments</h3>
+            <p>Schedule and view appointments</p>
+            </div>
+            <div class="card">
+            <i class="fas fa-file-medical-alt"></i>
+            <h3>Records</h3>
+            <p>View medical records & prescriptions</p>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section class="about">
+            <h2>About Our System</h2>
+            <p>This Hospital Management System allows admins to efficiently manage doctor, patient, and appointment records. Built for speed, accessibility, and ease of use.</p>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Al_Moeez Hospital. All rights reserved.</p>
+        </footer>
+    
+</body>
+</html>

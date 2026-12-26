@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  
+</head>
+<body>
+  <!-- <h2 id="heading">Hover or Click the Button</h2>
+  <button id="btn">Click Me</button>
+
+  <script src="script.js"></script> -->
+
+  <h2>Login</h2>
+  
+  <form id="loginForm">
+    <label>Username:</label>
+    <input type="text" id="username" /><br /><br />
+    
+    <label>Password:</label>
+    <input type="password" id="password" /><br /><br />
+    
+    <button type="submit">Login</button>
+  </form>
+  
+  <p id="msg"></p>
+
+
+<script>
+    // let var1=document.getElementById("btn");
+    // let headings=document.getElementById("heading")
+    // var1.addEventListener("click", function(){
+    //     headings.innerText="button clicked";
+    // });
+
+    // var1.addEventListener("mouseover", function(){
+    //     headings.style.color="red";
+    // });
+
+    // var1.addEventListener("mouseout", function(){
+    //     headings.style.color="black";
+    // });
+
+
+    let form=document.getElementById("loginForm");
+    form.addEventListener("submit",function(event){
+        event.preventDefault();
+
+        let User=document.getElementById("username").value;
+        let pass=document.getElementById("password").value;
+        let msg=document.getElementById("msg");
+
+        if(User==="" || pass===""){
+            msg.innerText="All fields required";
+            msg.style.color="red";
+        }
+        else{
+            msg.innerText="khush raho";
+        }
+    });
+
+  </script>
+</body>
+</html>

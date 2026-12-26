@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web forms</title>
+    <style>
+        body{
+            background-color: rgb(245, 217, 180);
+            color: rgb(58, 22, 223);
+        }
+    </style>
+</head>
+<body>
+    <form action="validate.php">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname"><br>
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname">
+        <br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="Female">Female</label>
+
+        <p>In this word full of fake people,i have :</p>
+        <input type="checkbox" id="Family" name="Real" value="Family">
+        <label for="Family">Family</label>
+        <input type="checkbox" id="Friends" name="Real" value="Friends">
+        <label for="Friends">Friends</label>
+        <input type="checkbox" id="Cousion" name="Real" value="Cousion">
+        <label for="Cousion">Cousion</label>
+        <br>
+        <input type="submit" value="submit now">
+        <input type="button" value="click me" onclick="alert('WELCOME')">
+        <input type="reset" value="reset form">
+        <br>
+        <label for="password">Enter Password:</label>
+        <input type="Password" id="Password" name="Password"><br>
+        <input type="date">
+        <br>
+
+        <label for="pets">Pets:</label>
+        <select id="pets">
+            <option value="dog">Dog</option>
+            <option value="cat">Cat</option>
+            <option value="cow">Cow</option>
+            <option value="Horse">Horse</option>
+        </select>
+    </form>
+</body>
+</html>

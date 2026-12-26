@@ -1,0 +1,22 @@
+table{
+    border:2px solid black;
+    border-collapse: collapse;
+    width: 400px;
+}
+p{
+    margin-top: 2px;
+    margin-bottom: 4px;
+    border:2px solid black;
+    background-color: lightblue;
+}
+th{
+    padding: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    
+}
+td{
+    border:1px solid black;
+    background-color: azure;
+}

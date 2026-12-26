@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Layout</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        h1{
+            text-align: center;
+        }
+        p.intro{
+            max-width: 800px;
+            margin: 10px auto;
+        }
+        section{
+            width: 1000px;
+            margin: 0px auto;
+            border: 5px solid rgb(165, 22, 22);
+            display: flex;
+        }
+        article{
+            flex: 2;
+            background-color: rgb(192, 156, 156);
+            padding: 20px;
+        }
+        header{
+            background-color: rgb(202, 202, 14);
+            width: 1000px;
+            margin:0px auto;
+            padding: 10px;
+            display:flex; 
+            justify-content: space-between;
+        }
+        ul{
+            display: flex;
+            list-style-type: none;
+            gap: 30px;
+            justify-content: center;
+            padding:10px;
+        }
+        li{
+            padding: 20px;
+        }
+        li a{
+            text-decoration: none;
+            font-weight: bold;
+        }
+        aside{
+            flex:1;
+            background-color: rgb(11, 89, 153);
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+    <p class="intro">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+        Rerum mollitia fugiat facilis quo corrupti quasi provident a aliquid qui sed?
+    </p>
+    <header>
+        <h1>Flexbox Challenge</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+    <section>
+        <article>
+            <h2>Lorem ipsum dolor sit.</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                Doloremque laudantium earum consectetur repudiandae aspernatur laborum necessitatibus 
+                quidem amet ipsa accusamus voluptates, pariatur libero sed esse quae similique quia ipsam. 
+                Voluptatem illum ad architecto vero voluptate quisquam rerum et possimus itaque incidunt, expedita quod 
+                dolorum totam ullam quaerat pariatur velit praesentium.
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. 
+                Doloremque laudantium earum consectetur repudiandae aspernatur laborum necessitatibus 
+                quidem amet ipsa accusamus voluptates, pariatur libero sed esse quae similique quia ipsam. 
+                Voluptatem illum ad architecto vero voluptate quisquam rerum et possimus itaque incidunt.
+            </p>
+        </article>
+        <aside>
+            <h2>Lorem ipsum dolor</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Reiciendis, incidunt veritatis. At quaerat doloribus esse accusamus amet provident pariatur expedita.
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam veritatis sit distinctio ut,
+                 repudiandae perspiciatis quas veniam, ullam, consequatur voluptatem nisi suscipit quis fugiat 
+                 animi quidem facere qui error doloremque impedit dolorum voluptates quae corporis iusto? 
+                 Consequuntur ipsam fugit optio.
+            </p>
+        </aside>  
+    </section>
+</body>
+</html>

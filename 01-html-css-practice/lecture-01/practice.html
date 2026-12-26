@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zain Ali Yousaf - Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Zain Ali Yousaf</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="about-container">
+        <img src="passport.jpg" alt="Zain Ali Yousaf" class="profile-pic">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>I am a BS Computer Science student at the University of Gujrat, passionate about technology and software development. My goal is to enhance my programming skills and contribute to innovative projects in the tech industry.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-container">
+        <h2>Skills</h2>
+        <ul>
+            <li>C++ Programming</li>
+            <li>HTML & CSS</li>
+            <li>Problem Solving</li>
+            <li>Leadership</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="projects-container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project">
+                <h3>Shopping Management System</h3>
+                <p>Developed a C++ project utilizing linked lists for efficient shopping management.</p>
+            </div>
+            <div class="project">
+                <h3>Warehouse Management System</h3>
+                <p>Designed in C++ with object-oriented programming concepts.</p>
+            </div>
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>Built a responsive personal portfolio using HTML and CSS.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="hobbies-container">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Spending time with friends</li>
+            <li>Playing and watching cricket</li>
+        </ul>
+    </section>
+
+    <section id="achievements" class="achievements-container">
+        <h2>Achievements</h2>
+        <ul>
+            <li>1st position in 200-meter race</li>
+            <li>Captain of inter-village tournament team</li>
+            <li>Won inter-college tournament as Captain</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact-container">
+        <h2>Contact Me</h2>
+        <p>Phone: +923 404811692</p>
+        <p>Email: zainaliyousaf28042004@example.com</p>
+        <div class="social-links">
+            <a href="#"><img src="Instagram_icon.png.webp" alt="Instagram"> Zain Ali Yousaf56</a>
+            <a href="#"><img src="Facebook_logo_(square).png" alt="Facebook"> Zain Ali Yousaf</a
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Zain Ali Yousaf. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
+
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #d3cccc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background: #003366;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background-color: white;
+    color: #003366;
+    border-radius: 5px;
+}
+
+/* About Section */
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.profile-pic {
+    width: 300px;
+    height: 250px;
+    border-radius: 50%;
+    border: 3px solid #007bff;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+/* Skills */
+.skills-container,
+.hobbies-container,
+.achievements-container,
+.contact-container {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.skills-container ul,
+.hobbies-container ul,
+.achievements-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-container li,
+.hobbies-container li,
+.achievements-container li {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+/* Projects */
+.projects-container {
+    text-align: center;
+    padding: 40px;
+}
+
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.project {
+    background: white;
+    color: #333;
+    padding: 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 5px;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact */
+.contact-container {
+    background: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-container p {
+    margin: 10px 0;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    background: #007bff;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.social-links img {
+    width: 25px;
+    height: 25px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #003366;
+    color: white;
+}
